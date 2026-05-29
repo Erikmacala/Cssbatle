@@ -1,0 +1,224 @@
+:root{
+    --yellow: hsl(52, 77%, 61%);
+    --black: hsl(0, 0%, 0%);
+    --grey: hsl(0, 0%, 47%);
+    --white: hsl(0, 0%, 100%);
+}
+
+body{
+    margin: 0;
+}
+
+.site-header{
+    padding: 12px;
+    display: flex;
+    gap: 90%;
+}
+
+.logo{
+    font-size: 28px;
+    margin-top: 0.5%;
+    margin-left: 1%;
+    color: var(--grey);
+}
+
+.hr{
+    width: 30px;
+    height: 2px;
+    background-color: var(--black);
+}
+
+.menu-button{
+    width: 20%;
+}
+
+
+.hero-section{
+    background-color: var(--yellow);
+}
+
+.hero-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hero-image{
+    max-width: 100%;
+    height: 100%;
+}
+
+.hero-label{
+    background-color: var(--white);
+    color: var(--black);
+    font-size: 72px;
+    font-weight: bold;
+    padding: 16px;
+    width: 80%;
+}
+
+.hero-title{
+    margin-top: -10%;
+    font-size: 48px;
+    width: 100%;
+}
+
+.hero-source{
+    margin-top: -4%;
+    font-size: 18px;
+}
+
+.hero-source span{
+    text-decoration: underline;
+    font-weight: bold;
+    gap: 5px;
+    letter-spacing: 3px;
+}
+
+.hero-button{
+    background-color: var(--white);
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 58px;
+    padding-right: 58px;
+    width: 50%;
+    text-decoration: none;
+    margin-top: 5%;
+}
+
+.hero-button:hover{
+    background-color: black;
+    color: var(--white);
+    cursor: pointer;
+}
+
+.hero-right-side{
+    margin-top: 9%;
+
+}
+
+.hero-text{
+    text-align: center;
+}
+
+.profile-heading{
+    text-align: center;
+    margin-top: 3%;
+}
+
+.profile-title{
+    font-size: 64px;
+}
+
+.profile-subtitle{
+    margin-top: -3%;
+    font-size: 24px;
+}
+
+.profile-content{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 5%;
+    margin-left: 13%;
+
+}
+
+
+.about-card{
+    width: 450px;
+    margin-left: 2%;
+}
+
+.section-title{
+    font-size: 42px;
+}
+
+.about-text{
+    font-size: 24px;
+    line-height: 2;
+
+}
+
+.profile-photo-wrapper{
+    width: 450px;
+    height: 450px;
+    background-color: var(--yellow);
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+
+.profile-photo{
+    width: 100%;
+    height: 100%;
+}
+
+.details-card{
+    margin-left: 5%;
+    line-height: 2;
+}
+
+.details-card h3{
+    margin-top: 12%;
+    margin-bottom: 10%;
+}
+
+.detail-item strong{
+    font-size: 24px;
+}
+
+.detail-item span{
+    font-size: 20px;
+}
+
+.social-links{
+    margin-top: 15%;
+    display: flex;
+    gap: 24px;
+}
+
+.image-credit a{
+    font-size: 18px;
+    color: black;
+}
+
+.profile-section{
+    margin-bottom: 10%;
+}
+
+
+
+@media only screen and (max-width: 768px) {
+    .hero-section{
+        padding: 20px;
+    }
+
+}
+@media only screen and (max-width: 1500px) {
+    .hero-section{
+        padding: 20px;
+    }
+
+}
+@media only screen and (max-width: 810px) {
+    .site-header{
+        gap: 80%;
+    }
+
+}
+@media only screen and (max-width: 325px) {
+    .site-header{
+        gap: 70%;
+    }
+
+}
+@media only screen and (max-width: 1056px) {
+    .about-card-left{
+        width: 90%;
+    }
+
+    .about-text{
+        width: 90%;
+    }
+
+}
